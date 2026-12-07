@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="pt-PT">
 <head>
@@ -47,14 +46,14 @@
       </div>
     </section>
     <section class="section" id="comparador">
-      <div class="section-head"><div class="kicker">Ferramenta de informação</div><h2>Comparador de plataformas</h2><p>Escolhe duas plataformas para veres, lado a lado, o que já está confirmado e o que deves verificar antes de aderir.</p></div>
+      <div class="section-head"><div class="kicker">Ferramenta de informação</div><h2>Comparação de bónus de boas-vindas</h2><p>Compara duas plataformas e consulta a percentagem anunciada, o limite do bónus e as condições que ainda precisam de confirmação.</p></div>
       <div class="compare-wrap">
         <div class="compare-controls">
           <label for="compare-a">Primeira plataforma<select id="compare-a"><option value="elephant">ElephantBet</option><option value="placard">Placard</option><option value="mega">Mega Live Game</option><option value="nice">Nicebet</option><option value="olabet">OláBet</option><option value="betyetu">Betyetu</option></select></label>
           <label for="compare-b">Segunda plataforma<select id="compare-b"><option value="placard">Placard</option><option value="elephant">ElephantBet</option><option value="mega">Mega Live Game</option><option value="nice">Nicebet</option><option value="olabet">OláBet</option><option value="betyetu">Betyetu</option></select></label>
         </div>
         <div style="overflow-x:auto"><table class="compare-table"><thead><tr><th>Critério</th><th id="compare-name-a">ElephantBet</th><th id="compare-name-b">Placard</th></tr></thead><tbody id="compare-results"><tr><td>Acesso neste site</td><td>Link disponível</td><td>Link disponível</td></tr></tbody></table></div>
-        <p class="compare-note"><span class="compare-badge">Informação a confirmar</span><br>Os bónus, métodos de pagamento, limites, jogos, levantamentos e licenças podem mudar e variar por conta. Não publicamos valores nem vantagens sem confirmação documental. Consulta sempre os termos oficiais de cada operador antes de depositar.</p>
+        <p class="compare-note"><span class="compare-badge">Informação a confirmar</span><br>Os valores de 300% e até 10.000 MT para ElephantBet e Placard, bem como a indicação de 200% para OláBet, foram comunicados como informação preliminar e ainda exigem confirmação dos termos oficiais. Não assumas que são ofertas de boas-vindas até essa condição estar confirmada. Verifica sempre elegibilidade, depósito mínimo/máximo, rollover e prazo antes de depositar.</p>
       </div>
     </section>
     <section class="disclosure"><strong>18+ | Jogo responsável</strong><br>Alguns botões são links de parceiro. As promoções, os bónus e as condições são definidos pelas plataformas e podem mudar sem aviso. Confirma sempre os termos nos canais oficiais. Nunca apostes dinheiro de que precisas para viver.</section>
@@ -68,25 +67,8 @@
     document.getElementById('deny-age').addEventListener('click',()=>{document.querySelector('.gate-card').innerHTML='<div class="gate-logo"><span class="brand-mark">Z</span> ZTOMAS OFICIAL</div><h2>Acesso não permitido</h2><p>Este site é exclusivo para maiores de 18 anos. Obrigado pela compreensão.</p>';});
 
     const compareData={
-      elephant:{name:'ElephantBet',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
-      placard:{name:'Placard',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
-      mega:{name:'Mega Live Game',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
-      nice:{name:'Nicebet',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
-      olabet:{name:'OláBet',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
-      betyetu:{name:'Betyetu',access:'Link de parceiro configurado',bonus:'Consultar condições oficiais',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'}
-    };
-    const compareRows=[['Acesso neste site','access'],['Bónus e requisitos','bonus'],['Métodos de depósito','payments'],['Jogos disponíveis','games'],['Levantamentos e prazos','withdrawals'],['Licenciamento','license']];
-    function renderComparison(){
-      const a=document.getElementById('compare-a').value;
-      const b=document.getElementById('compare-b').value;
-      const first=compareData[a],second=compareData[b];
-      document.getElementById('compare-name-a').textContent=first.name;
-      document.getElementById('compare-name-b').textContent=second.name;
-      document.getElementById('compare-results').innerHTML=compareRows.map(([label,key])=>`<tr><td>${label}</td><td>${first[key]}</td><td>${second[key]}</td></tr>`).join('');
-    }
-    document.getElementById('compare-a').addEventListener('change',renderComparison);
-    document.getElementById('compare-b').addEventListener('change',renderComparison);
-    renderComparison();
-  </script>
-</body>
-</html>
+      elephant:{name:'ElephantBet',access:'Link de parceiro configurado',welcome:'Campanha de 300% comunicada; confirmar se corresponde a uma oferta de boas-vindas.',percent:'300% (informação comunicada; confirmar termos oficiais)',maximum:'Até 10.000 MT (limite comunicado; confirmar campanha em vigor)',deposit:'Foi indicado limite de depósito até 25.000 MT; confirmar regras aplicáveis.',requirements:'A confirmar nos termos oficiais: elegibilidade, rollover e prazo.',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
+      placard:{name:'Placard',access:'Link de parceiro configurado',welcome:'Campanha de 300% comunicada; confirmar se corresponde a uma oferta de boas-vindas.',percent:'300% (informação comunicada; confirmar termos oficiais)',maximum:'Até 10.000 MT (limite comunicado; confirmar campanha em vigor)',deposit:'Foi indicado limite de depósito até 25.000 MT; confirmar regras aplicáveis.',requirements:'A confirmar nos termos oficiais: elegibilidade, rollover e prazo.',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
+      mega:{name:'Mega Live Game',access:'Link de parceiro configurado',welcome:'A confirmar nos canais oficiais.',percent:'A confirmar',maximum:'A confirmar',deposit:'A confirmar',requirements:'A confirmar nos termos oficiais.',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
+      nice:{name:'Nicebet',access:'Link de parceiro configurado',welcome:'A confirmar nos canais oficiais.',percent:'A confirmar',maximum:'A confirmar',deposit:'A confirmar',requirements:'A confirmar nos termos oficiais.',payments:'Confirmar na plataforma',games:'Consultar catálogo oficial',withdrawals:'Confirmar regras e prazos oficiais',license:'Verificar na entidade reguladora'},
+      olabet:{name:'OláBet',access:'Link de parceiro
