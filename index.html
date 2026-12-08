@@ -441,7 +441,17 @@ if(promoSlides && promoDots){
 
   setInterval(()=>showPromo(promoIndex+1),5000);
 }
-      </script>
+     function closePromoPopup(){
+  const popup = document.getElementById('promoPopup');
+  if(popup) popup.classList.remove('show');
+}
+
+window.addEventListener('load',function(){
+  setTimeout(function(){
+    const popup = document.getElementById('promoPopup');
+    if(popup) popup.classList.add('show');
+  },3000);
+}); </script>
   <div class="promoPopup" id="promoPopup">
   <div style="display:flex;justify-content:space-between;align-items:center">
     <div class="kicker">🎁 MEGA BÔNUS MZ</div>
