@@ -10,7 +10,22 @@
 body{margin:0;background:var(--navy);color:white;font-family:Arial,sans-serif;padding-bottom:78px}
 header{position:sticky;top:0;z-index:5;background:var(--blue);box-shadow:0 3px 14px #0005}
 .wrap{width:min(1100px,94%);margin:auto}.head{height:62px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:19px;font-weight:1000;letter-spacing:1px}.brand b{display:inline-grid;place-items:center;background:white;color:var(--blue);border-radius:10px;width:38px;height:38px;margin-right:8px}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:19px;
+  font-weight:1000;
+  letter-spacing:1px;
+  white-space:nowrap;
+}.brand img{
+  width:38px;
+  height:38px;
+  object-fit:contain;
+  display:block;
+  flex-shrink:0;
+  border-radius:8px;
+}
 .menu{display:flex;justify-content:center;gap:10px;padding:9px 3%;border-top:1px solid #ffffff30;flex-wrap:wrap}.menu a{min-width:76px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;color:white;text-decoration:none;font-size:11px;font-weight:bold;border-radius:12px;background:#ffffff12}.menu a span:first-child{font-size:21px;line-height:1.2}.menu a:active,.menu a:hover{background:#ffffff28}
 .hero{padding:24px 0 30px}.heroBox{padding:28px 22px;border-radius:20px;background:linear-gradient(120deg,#10396d,#1769bd 60%,#382d78);border:1px solid #ffffff30}.welcomeBox{max-width:900px;margin:0 auto}.welcomeSub{font-size:clamp(18px,4vw,25px);line-height:1.25;margin:0 0 14px;color:#d9edff}.welcomeCall{font-weight:800;color:#fff;font-size:14px}.welcomeActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.welcomeActions .btn{margin:0}.welcomeActions .btn:last-child{background:#ffffff18;border:1px solid #ffffff50}@media(max-width:520px){.hero{padding-top:16px}.heroBox{padding:22px 16px}.welcomeActions{display:grid;grid-template-columns:1fr}.welcomeActions .btn{text-align:center}}
 .kicker{font-size:11px;letter-spacing:2px;color:#bfe1ff;font-weight:bold}h1{font-size:clamp(30px,7vw,56px);line-height:1.04;margin:14px 0}p{line-height:1.6;color:var(--muted);font-size:13px}
