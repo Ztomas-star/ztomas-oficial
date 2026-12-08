@@ -442,4 +442,13 @@ if(promoSlides && promoDots){
   setInterval(()=>showPromo(promoIndex+1),5000);
 }
       </script>
+  <div class="promoPopup" id="promoPopup">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div class="kicker">🎁 MEGA BÔNUS MZ</div>
+    <button type="button" onclick="closePromoPopup()" style="background:none;color:white;border:0;font-size:25px">×</button>
+  </div>
+  <h3>🔥 PROMOÇÕES E NOVIDADES!</h3>
+  <p>Descobre as campanhas e ofertas disponíveis nas nossas plataformas.</p>
+  <a class="btn" href="#" onclick="closePromoPopup();openPromos();return false">VER PROMOÇÕES</a>
+  </div>
 </body></html>
