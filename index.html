@@ -164,4 +164,119 @@ document.getElementById('year').textContent=new Date().getFullYear();
 function openCompare(){document.getElementById('compareModal').classList.add('open');document.body.style.overflow='hidden'}
 function closeCompare(){document.getElementById('compareModal').classList.remove('open');document.body.style.overflow=''}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePlatforms();closePromos();closeCompare()}});
-</script></body></html>
+</script>
+
+<div class="modal" id="tipsModal" role="dialog" aria-modal="true" aria-labelledby="tipsTitle" onclick="if(event.target===this)closeTips()">
+<div class="modalBox">
+<div class="modalHead">
+<div>
+<div class="kicker">MEGA BÔNUS MZ · GUIA INFORMATIVO</div>
+<h2 id="tipsTitle">📘 DICAS DE JOGO — AVIATOR</h2>
+</div>
+<button class="close" onclick="closeTips()">×</button>
+</div>
+
+<p class="modalIntro">Aprende como funciona o Aviator, conhece os multiplicadores e descobre como controlar melhor o teu orçamento.</p>
+
+<div class="modalNotice">
+<strong>⚠️ ATENÇÃO:</strong> Não existe método que garanta ganhos ou impeça perdas no Aviator. Cada ronda tem um resultado incerto.
+</div>
+
+<div class="promoList">
+
+<article class="promoItem">
+<div class="brandName">01 · COMO FUNCIONA</div>
+<h3>✈️ Conhece o Aviator</h3>
+<p>O avião começa a voar e o multiplicador aumenta. O jogador deve levantar a aposta antes de o avião desaparecer.</p>
+<p><b>Exemplo:</b> apostas 50 MT e levantas em 1.50x. Recebes 75 MT no total. O ganho é de 25 MT.</p>
+<p>Se o avião desaparecer antes do levantamento, perdes os 50 MT.</p>
+</article>
+
+<article class="promoItem">
+<div class="brandName">02 · CONTROLO DO DINHEIRO</div>
+<h3>💰 Como reduzir os riscos</h3>
+<ul>
+<li>Começa com valores pequenos.</li>
+<li>Define um orçamento antes de jogar.</li>
+<li>Não uses dinheiro das necessidades básicas.</li>
+<li>Não aumentes apostas para recuperar perdas.</li>
+<li>Define um limite de tempo.</li>
+<li>Para quando atingires o limite de perda.</li>
+</ul>
+</article>
+
+<article class="promoItem">
+<div class="brandName">03 · EXEMPLO PRÁTICO</div>
+<h3>📊 Gestão de banca</h3>
+<p>Imagina que tens 500 MT reservados para entretenimento:</p>
+<ul>
+<li>Banca inicial: 500 MT.</li>
+<li>Aposta de exemplo: 10 MT.</li>
+<li>Limite de perda: 100 MT.</li>
+<li>Ao perderes 100 MT, termina a sessão.</li>
+</ul>
+<p>Esta organização não garante lucro. Apenas limita o dinheiro exposto ao risco.</p>
+</article>
+
+<article class="promoItem">
+<div class="brandName">04 · MULTIPLICADORES</div>
+<h3>🎯 Exemplos com 20 MT</h3>
+<div class="tableScroll">
+<table>
+<thead><tr><th>Multiplicador</th><th>Total recebido</th><th>Ganho</th></tr></thead>
+<tbody>
+<tr><td>1.20x</td><td>24 MT</td><td>4 MT</td></tr>
+<tr><td>1.50x</td><td>30 MT</td><td>10 MT</td></tr>
+<tr><td>2.00x</td><td>40 MT</td><td>20 MT</td></tr>
+<tr><td>3.00x</td><td>60 MT</td><td>40 MT</td></tr>
+</tbody>
+</table>
+</div>
+<p>Estes são exemplos de pagamentos caso o levantamento seja realizado a tempo. Nenhum multiplicador é garantido.</p>
+</article>
+
+<article class="promoItem">
+<div class="brandName">05 · ERROS A EVITAR</div>
+<h3>🚫 Cinco erros perigosos</h3>
+<ul>
+<li>Tentar recuperar imediatamente o dinheiro perdido.</li>
+<li>Aumentar apostas por emoção.</li>
+<li>Jogar sem estabelecer limites.</li>
+<li>Acreditar em previsões garantidas.</li>
+<li>Continuar depois de ultrapassar o orçamento.</li>
+</ul>
+</article>
+
+<article class="promoItem">
+<div class="brandName">06 · MITOS E VERDADES</div>
+<h3>🧠 Não acredites em falsas estratégias</h3>
+<ul>
+<li>Uma ronda anterior não garante a próxima.</li>
+<li>Não existe horário secreto para ganhar.</li>
+<li>Grupos de sinais não garantem resultados.</li>
+<li>Uma sequência de resultados baixos não garante um resultado alto.</li>
+<li>Resultados passados não permitem prever com certeza o futuro.</li>
+</ul>
+</article>
+
+<article class="promoItem">
+<div class="brandName">07 · SABER PARAR</div>
+<h3>🛑 A tua segurança vem primeiro</h3>
+<ul>
+<li>Define quanto podes gastar.</li>
+<li>Estabelece um horário para terminar.</li>
+<li>Não jogues para recuperar perdas.</li>
+<li>Faz pausas regulares.</li>
+<li>Se o jogo causar problemas, interrompe a atividade e procura apoio.</li>
+</ul>
+</article>
+
+</div>
+
+<div class="modalNotice">
+<strong>🔞 JOGO RESPONSÁVEL — 18+</strong><br>
+O Aviator envolve risco financeiro. Nenhuma estratégia elimina a possibilidade de perder. Nunca apostes dinheiro de que precisas para viver.
+</div>
+</div>
+</div>
+</body></html>
