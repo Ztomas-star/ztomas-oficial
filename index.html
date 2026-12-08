@@ -400,4 +400,46 @@ document.getElementById('tipsModal').classList.remove('open');
 document.body.style.overflow='';
 }
                         </script>
+  <script>
+function openTips(){
+  document.getElementById('tipsModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeTips(){
+  document.getElementById('tipsModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+let promoIndex = 0;
+const promoSlides = document.getElementById('promoSlides');
+const promoDots = document.getElementById('promoDots');
+const promoTotal = promoSlides ? promoSlides.children.length : 0;
+
+function showPromo(index){
+  if(!promoSlides || !promoTotal) return;
+  promoIndex = (index + promoTotal) % promoTotal;
+  promoSlides.style.transform = 'translateX(-' + promoIndex * 100 + '%)';
+
+  if(promoDots){
+    promoDots.querySelectorAll('span').forEach((dot,i)=>{
+      dot.classList.toggle('active',i === promoIndex);
+    });
+  }
+}
+
+function movePromo(direction){
+  showPromo(promoIndex + direction);
+}
+
+if(promoSlides && promoDots){
+  for(let i=0;i<promoTotal;i++){
+    const dot=document.createElement('span');
+    if(i===0) dot.classList.add('active');
+    promoDots.appendChild(dot);
+  }
+
+  setInterval(()=>showPromo(promoIndex+1),5000);
+}
+      </script>
 </body></html>
